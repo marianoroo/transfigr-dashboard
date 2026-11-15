@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-08T22:05:21Z",
- "as_of": "2026-11-09",
+ "generated_at": "2026-11-15T22:05:41Z",
+ "as_of": "2026-11-16",
  "sources": {
   "meta": "Meta Ads API via Claude connector, ad account 4085972288327697 (lifetime rows + weekly campaign/ad set rows)",
   "linkedin": "LinkedIn Campaign Manager, account 559843556 (lifetime), read in Chrome",
@@ -13,7 +13,7 @@
     "name": "Transfigr | Sign Ups",
     "spend": 2041.86,
     "impressions": 61030,
-    "reach": null,
+    "reach": 34380,
     "clicks": 499,
     "link_clicks": 365,
     "results": null,
@@ -27,25 +27,25 @@
    {
     "id": "120251011082670005",
     "name": "Engagement Campaign",
-    "spend": 411.02,
-    "impressions": 35320,
-    "reach": 18328,
-    "clicks": 857,
-    "link_clicks": 690,
-    "results": 1021,
+    "spend": 515.58,
+    "impressions": 45482,
+    "reach": 21925,
+    "clicks": 1059,
+    "link_clicks": 843,
+    "results": 1211,
     "status": "active",
-    "ctr": 0.0243,
-    "cpc": 0.48,
-    "cpm": 11.64,
+    "ctr": 0.0233,
+    "cpc": 0.49,
+    "cpm": 11.34,
     "result_type": "Profile and Page visits",
-    "cost_per_result": 0.4
+    "cost_per_result": 0.43
    },
    {
     "id": "120244622837150005",
     "name": "Instagram post: In case you missed it, grocery...",
     "spend": 48.91,
     "impressions": 1841,
-    "reach": null,
+    "reach": 1384,
     "clicks": 63,
     "link_clicks": 62,
     "results": 62,
@@ -61,7 +61,7 @@
     "name": "Instagram post: Building an emergency fund when...",
     "spend": 48.89,
     "impressions": 2075,
-    "reach": null,
+    "reach": 1560,
     "clicks": 94,
     "link_clicks": 93,
     "results": 94,
@@ -77,7 +77,7 @@
     "name": "Instagram post: Still using the same old budget?...",
     "spend": 48.87,
     "impressions": 1939,
-    "reach": null,
+    "reach": 1601,
     "clicks": 74,
     "link_clicks": 70,
     "results": 71,
@@ -93,7 +93,7 @@
     "name": "Instagram post: Think Wills are just for old...",
     "spend": 48.85,
     "impressions": 3530,
-    "reach": null,
+    "reach": 2730,
     "clicks": 99,
     "link_clicks": 101,
     "results": 99,
@@ -109,7 +109,7 @@
     "name": "Instagram post: What is the singles tax? It's...",
     "spend": 48.85,
     "impressions": 6565,
-    "reach": null,
+    "reach": 5543,
     "clicks": 632,
     "link_clicks": 658,
     "results": 643,
@@ -125,7 +125,7 @@
     "name": "Instagram post: So you got paid. What you do next...",
     "spend": 48.83,
     "impressions": 2013,
-    "reach": null,
+    "reach": 1390,
     "clicks": 68,
     "link_clicks": 63,
     "results": 65,
@@ -141,7 +141,7 @@
     "name": "Instagram post: Building an emergency fund when...",
     "spend": 48.8,
     "impressions": 2427,
-    "reach": null,
+    "reach": 1943,
     "clicks": 80,
     "link_clicks": 78,
     "results": 81,
@@ -157,7 +157,7 @@
     "name": "Instagram post: Think Wills are just for old...",
     "spend": 48.8,
     "impressions": 2261,
-    "reach": null,
+    "reach": 1899,
     "clicks": 88,
     "link_clicks": 90,
     "results": 89,
@@ -173,7 +173,7 @@
     "name": "Instagram post: The data doesn't lie – everything...",
     "spend": 48.77,
     "impressions": 1791,
-    "reach": null,
+    "reach": 1392,
     "clicks": 71,
     "link_clicks": 73,
     "results": 72,
@@ -189,7 +189,7 @@
     "name": "Instagram post: So you've started building your...",
     "spend": 48.73,
     "impressions": 4521,
-    "reach": null,
+    "reach": 3217,
     "clicks": 225,
     "link_clicks": 226,
     "results": 217,
@@ -205,7 +205,7 @@
     "name": "Instagram post: Do you find yourself spending...",
     "spend": 48.72,
     "impressions": 1398,
-    "reach": null,
+    "reach": 1000,
     "clicks": 31,
     "link_clicks": 32,
     "results": 34,
@@ -221,7 +221,7 @@
     "name": "Instagram post: Now more than ever, it’s...",
     "spend": 48.65,
     "impressions": 2626,
-    "reach": null,
+    "reach": 1840,
     "clicks": 53,
     "link_clicks": 59,
     "results": 58,
@@ -237,7 +237,7 @@
     "name": "Instagram post: Your super is not automatically a...",
     "spend": 48.64,
     "impressions": 3536,
-    "reach": null,
+    "reach": 3008,
     "clicks": 86,
     "link_clicks": 87,
     "results": 96,
@@ -253,7 +253,7 @@
     "name": "Instagram post: Ever notice how some people can...",
     "spend": 27.5,
     "impressions": 802,
-    "reach": null,
+    "reach": 642,
     "clicks": 19,
     "link_clicks": 20,
     "results": 24,
@@ -269,7 +269,7 @@
     "name": "Instagram post: According to Roy Morgan's 'Single...",
     "spend": 20.88,
     "impressions": 911,
-    "reach": null,
+    "reach": 769,
     "clicks": 24,
     "link_clicks": 26,
     "results": 23,
@@ -285,13 +285,13 @@
     "name": "Instagram post: Financial wellbeing isn't...",
     "spend": 20.86,
     "impressions": 1826,
-    "reach": null,
+    "reach": 1442,
     "clicks": 28,
     "link_clicks": 29,
     "results": 29,
     "status": "completed",
     "ctr": 0.0153,
-    "cpc": 0.74,
+    "cpc": 0.75,
     "cpm": 11.42,
     "result_type": "Instagram profile visits",
     "cost_per_result": 0.72
@@ -301,7 +301,7 @@
     "name": "Instagram post: Is there a price on loyalty? 💸...",
     "spend": 20.84,
     "impressions": 1432,
-    "reach": null,
+    "reach": 1240,
     "clicks": 24,
     "link_clicks": 23,
     "results": 24,
@@ -317,7 +317,7 @@
     "name": "Instagram post: Still getting your head around...",
     "spend": 0.0,
     "impressions": 0,
-    "reach": null,
+    "reach": 0,
     "clicks": 0,
     "link_clicks": 0,
     "results": null,
@@ -335,7 +335,7 @@
     "name": "AU | YOUNG FAMILIES | 30-48",
     "spend": 1497.53,
     "impressions": 49034,
-    "reach": null,
+    "reach": 29656,
     "clicks": 330,
     "link_clicks": 224,
     "results": 3,
@@ -349,11 +349,29 @@
     "cost_per_result": 499.18
    },
    {
+    "id": "120251011082680005",
+    "name": "How to build emergency fund",
+    "spend": 515.58,
+    "impressions": 45482,
+    "reach": 21925,
+    "clicks": 1059,
+    "link_clicks": 843,
+    "results": 1211,
+    "status": "active",
+    "campaign_id": "120251011082670005",
+    "campaign_name": "Engagement Campaign",
+    "ctr": 0.0233,
+    "cpc": 0.49,
+    "cpm": 11.34,
+    "result_type": "Profile and Page visits",
+    "cost_per_result": 0.43
+   },
+   {
     "id": "120251081166870005",
     "name": "AU | YOUNG FAMILIES | 30-48 | BROAD",
     "spend": 514.27,
     "impressions": 10710,
-    "reach": null,
+    "reach": 5270,
     "clicks": 136,
     "link_clicks": 119,
     "results": 2,
@@ -367,29 +385,11 @@
     "cost_per_result": 257.14
    },
    {
-    "id": "120251011082680005",
-    "name": "How to build emergency fund",
-    "spend": 411.02,
-    "impressions": 35320,
-    "reach": 18328,
-    "clicks": 857,
-    "link_clicks": 690,
-    "results": 1021,
-    "status": "active",
-    "campaign_id": "120251011082670005",
-    "campaign_name": "Engagement Campaign",
-    "ctr": 0.0243,
-    "cpc": 0.48,
-    "cpm": 11.64,
-    "result_type": "Profile and Page visits",
-    "cost_per_result": 0.4
-   },
-   {
     "id": "120244622837460005",
     "name": "Instagram post: In case you missed it, grocery...",
     "spend": 48.91,
     "impressions": 1841,
-    "reach": null,
+    "reach": 1384,
     "clicks": 63,
     "link_clicks": 62,
     "results": 62,
@@ -407,7 +407,7 @@
     "name": "Instagram post: Building an emergency fund when...",
     "spend": 48.89,
     "impressions": 2075,
-    "reach": null,
+    "reach": 1560,
     "clicks": 94,
     "link_clicks": 93,
     "results": 94,
@@ -425,7 +425,7 @@
     "name": "Instagram post: Still using the same old budget?...",
     "spend": 48.87,
     "impressions": 1939,
-    "reach": null,
+    "reach": 1601,
     "clicks": 74,
     "link_clicks": 70,
     "results": 71,
@@ -443,7 +443,7 @@
     "name": "Instagram post: Think Wills are just for old...",
     "spend": 48.85,
     "impressions": 3530,
-    "reach": null,
+    "reach": 2730,
     "clicks": 99,
     "link_clicks": 101,
     "results": 99,
@@ -461,7 +461,7 @@
     "name": "Instagram post: What is the singles tax? It's...",
     "spend": 48.85,
     "impressions": 6565,
-    "reach": null,
+    "reach": 5543,
     "clicks": 632,
     "link_clicks": 658,
     "results": 643,
@@ -479,7 +479,7 @@
     "name": "Instagram post: So you got paid. What you do next...",
     "spend": 48.83,
     "impressions": 2013,
-    "reach": null,
+    "reach": 1390,
     "clicks": 68,
     "link_clicks": 63,
     "results": 65,
@@ -497,7 +497,7 @@
     "name": "Instagram post: Building an emergency fund when...",
     "spend": 48.8,
     "impressions": 2427,
-    "reach": null,
+    "reach": 1943,
     "clicks": 80,
     "link_clicks": 78,
     "results": 81,
@@ -515,7 +515,7 @@
     "name": "Instagram post: Think Wills are just for old...",
     "spend": 48.8,
     "impressions": 2261,
-    "reach": null,
+    "reach": 1899,
     "clicks": 88,
     "link_clicks": 90,
     "results": 89,
@@ -533,7 +533,7 @@
     "name": "Instagram post: The data doesn't lie – everything...",
     "spend": 48.77,
     "impressions": 1791,
-    "reach": null,
+    "reach": 1392,
     "clicks": 71,
     "link_clicks": 73,
     "results": 72,
@@ -551,7 +551,7 @@
     "name": "Instagram post: So you've started building your...",
     "spend": 48.73,
     "impressions": 4521,
-    "reach": null,
+    "reach": 3217,
     "clicks": 225,
     "link_clicks": 226,
     "results": 217,
@@ -569,7 +569,7 @@
     "name": "Instagram post: Do you find yourself spending...",
     "spend": 48.72,
     "impressions": 1398,
-    "reach": null,
+    "reach": 1000,
     "clicks": 31,
     "link_clicks": 32,
     "results": 34,
@@ -587,7 +587,7 @@
     "name": "Instagram post: Now more than ever, it’s...",
     "spend": 48.65,
     "impressions": 2626,
-    "reach": null,
+    "reach": 1840,
     "clicks": 53,
     "link_clicks": 59,
     "results": 58,
@@ -605,7 +605,7 @@
     "name": "Instagram post: Your super is not automatically a...",
     "spend": 48.64,
     "impressions": 3536,
-    "reach": null,
+    "reach": 3008,
     "clicks": 86,
     "link_clicks": 87,
     "results": 96,
@@ -623,7 +623,7 @@
     "name": "AU | YOUNG FAMILIES | 30-48 | FINANCIAL PLAN",
     "spend": 30.06,
     "impressions": 1286,
-    "reach": null,
+    "reach": 1003,
     "clicks": 33,
     "link_clicks": 22,
     "results": 1,
@@ -641,7 +641,7 @@
     "name": "Instagram post: Ever notice how some people can...",
     "spend": 27.5,
     "impressions": 802,
-    "reach": null,
+    "reach": 642,
     "clicks": 19,
     "link_clicks": 20,
     "results": 24,
@@ -659,7 +659,7 @@
     "name": "Instagram post: According to Roy Morgan's 'Single...",
     "spend": 20.88,
     "impressions": 911,
-    "reach": null,
+    "reach": 769,
     "clicks": 24,
     "link_clicks": 26,
     "results": 23,
@@ -677,7 +677,7 @@
     "name": "Instagram post: Financial wellbeing isn't...",
     "spend": 20.86,
     "impressions": 1826,
-    "reach": null,
+    "reach": 1442,
     "clicks": 28,
     "link_clicks": 29,
     "results": 29,
@@ -685,7 +685,7 @@
     "campaign_id": "120248810768840005",
     "campaign_name": "Instagram post: Financial wellbeing isn't...",
     "ctr": 0.0153,
-    "cpc": 0.74,
+    "cpc": 0.75,
     "cpm": 11.42,
     "result_type": "Instagram profile visits",
     "cost_per_result": 0.72
@@ -695,7 +695,7 @@
     "name": "Instagram post: Is there a price on loyalty? 💸...",
     "spend": 20.84,
     "impressions": 1432,
-    "reach": null,
+    "reach": 1240,
     "clicks": 24,
     "link_clicks": 23,
     "results": 24,
@@ -713,7 +713,7 @@
     "name": "Instagram post: Still getting your head around...",
     "spend": 0.0,
     "impressions": 0,
-    "reach": null,
+    "reach": 0,
     "clicks": 0,
     "link_clicks": 0,
     "results": null,
@@ -731,7 +731,7 @@
     "name": "AU | EDUCATION | BROAD",
     "spend": 0.0,
     "impressions": 0,
-    "reach": null,
+    "reach": 0,
     "clicks": 0,
     "link_clicks": 0,
     "results": null,
@@ -749,7 +749,7 @@
     "name": "AU | BUDGET | BROAD",
     "spend": 0.0,
     "impressions": 0,
-    "reach": null,
+    "reach": 0,
     "clicks": 0,
     "link_clicks": 0,
     "results": null,
@@ -767,7 +767,7 @@
     "name": "AU | PRE-RETIREES | 50-64",
     "spend": 0.0,
     "impressions": 0,
-    "reach": null,
+    "reach": 0,
     "clicks": 0,
     "link_clicks": 0,
     "results": null,
@@ -787,7 +787,7 @@
     "name": "Image - 1 – Copy",
     "spend": 567.88,
     "impressions": 16803,
-    "reach": null,
+    "reach": 10583,
     "clicks": 91,
     "link_clicks": 67,
     "results": 1,
@@ -803,11 +803,31 @@
     "cost_per_result": 567.88
    },
    {
+    "id": "120251011082660005",
+    "name": "How to build emergency fund",
+    "spend": 515.58,
+    "impressions": 45482,
+    "reach": 21925,
+    "clicks": 1059,
+    "link_clicks": 843,
+    "results": 1211,
+    "status": "active",
+    "campaign_id": "120251011082670005",
+    "campaign_name": "Engagement Campaign",
+    "adset_id": "120251011082680005",
+    "adset_name": "How to build emergency fund",
+    "ctr": 0.0233,
+    "cpc": 0.49,
+    "cpm": 11.34,
+    "result_type": "Profile and Page visits",
+    "cost_per_result": 0.43
+   },
+   {
     "id": "120250662877410005",
     "name": "Image - 3 – Copy",
     "spend": 474.66,
     "impressions": 13543,
-    "reach": null,
+    "reach": 8397,
     "clicks": 90,
     "link_clicks": 56,
     "results": 2,
@@ -823,31 +843,11 @@
     "cost_per_result": 237.33
    },
    {
-    "id": "120251011082660005",
-    "name": "How to build emergency fund",
-    "spend": 411.02,
-    "impressions": 35320,
-    "reach": 18328,
-    "clicks": 857,
-    "link_clicks": 690,
-    "results": 1021,
-    "status": "active",
-    "campaign_id": "120251011082670005",
-    "campaign_name": "Engagement Campaign",
-    "adset_id": "120251011082680005",
-    "adset_name": "How to build emergency fund",
-    "ctr": 0.0243,
-    "cpc": 0.48,
-    "cpm": 11.64,
-    "result_type": "Profile and Page visits",
-    "cost_per_result": 0.4
-   },
-   {
     "id": "120251081166940005",
     "name": "Image - 1 – Copy",
     "spend": 294.64,
     "impressions": 6170,
-    "reach": null,
+    "reach": 3159,
     "clicks": 69,
     "link_clicks": 58,
     "results": 1,
@@ -867,7 +867,7 @@
     "name": "Videos – 3 – Copy",
     "spend": 173.97,
     "impressions": 5863,
-    "reach": null,
+    "reach": 4326,
     "clicks": 63,
     "link_clicks": 41,
     "results": null,
@@ -887,7 +887,7 @@
     "name": "Image - 3 – Copy",
     "spend": 152.36,
     "impressions": 3510,
-    "reach": null,
+    "reach": 2046,
     "clicks": 49,
     "link_clicks": 48,
     "results": 1,
@@ -907,7 +907,7 @@
     "name": "Videos – 4 – Copy",
     "spend": 113.5,
     "impressions": 4403,
-    "reach": null,
+    "reach": 3367,
     "clicks": 35,
     "link_clicks": 25,
     "results": null,
@@ -927,7 +927,7 @@
     "name": "Videos – 2 – Copy",
     "spend": 59.85,
     "impressions": 1693,
-    "reach": null,
+    "reach": 1258,
     "clicks": 12,
     "link_clicks": 7,
     "results": null,
@@ -947,7 +947,7 @@
     "name": "Instagram post: In case you missed it, grocery...",
     "spend": 48.91,
     "impressions": 1841,
-    "reach": null,
+    "reach": 1384,
     "clicks": 63,
     "link_clicks": 62,
     "results": 62,
@@ -967,7 +967,7 @@
     "name": "Instagram post: Building an emergency fund when...",
     "spend": 48.89,
     "impressions": 2075,
-    "reach": null,
+    "reach": 1560,
     "clicks": 94,
     "link_clicks": 93,
     "results": 94,
@@ -987,7 +987,7 @@
     "name": "Instagram post: Still using the same old budget?...",
     "spend": 48.87,
     "impressions": 1939,
-    "reach": null,
+    "reach": 1601,
     "clicks": 74,
     "link_clicks": 70,
     "results": 71,
@@ -1007,7 +1007,7 @@
     "name": "Instagram post: Think Wills are just for old...",
     "spend": 48.85,
     "impressions": 3530,
-    "reach": null,
+    "reach": 2730,
     "clicks": 99,
     "link_clicks": 101,
     "results": 99,
@@ -1027,7 +1027,7 @@
     "name": "Instagram post: What is the singles tax? It's...",
     "spend": 48.85,
     "impressions": 6565,
-    "reach": null,
+    "reach": 5543,
     "clicks": 632,
     "link_clicks": 658,
     "results": 643,
@@ -1047,7 +1047,7 @@
     "name": "Instagram post: So you got paid. What you do next...",
     "spend": 48.83,
     "impressions": 2013,
-    "reach": null,
+    "reach": 1390,
     "clicks": 68,
     "link_clicks": 63,
     "results": 65,
@@ -1067,7 +1067,7 @@
     "name": "Instagram post: Building an emergency fund when...",
     "spend": 48.8,
     "impressions": 2427,
-    "reach": null,
+    "reach": 1943,
     "clicks": 80,
     "link_clicks": 78,
     "results": 81,
@@ -1087,7 +1087,7 @@
     "name": "Instagram post: Think Wills are just for old...",
     "spend": 48.8,
     "impressions": 2261,
-    "reach": null,
+    "reach": 1899,
     "clicks": 88,
     "link_clicks": 90,
     "results": 89,
@@ -1107,7 +1107,7 @@
     "name": "Instagram post: The data doesn't lie – everything...",
     "spend": 48.77,
     "impressions": 1791,
-    "reach": null,
+    "reach": 1392,
     "clicks": 71,
     "link_clicks": 73,
     "results": 72,
@@ -1127,7 +1127,7 @@
     "name": "Instagram post: So you've started building your...",
     "spend": 48.73,
     "impressions": 4521,
-    "reach": null,
+    "reach": 3217,
     "clicks": 225,
     "link_clicks": 226,
     "results": 217,
@@ -1147,7 +1147,7 @@
     "name": "Instagram post: Do you find yourself spending...",
     "spend": 48.72,
     "impressions": 1398,
-    "reach": null,
+    "reach": 1000,
     "clicks": 31,
     "link_clicks": 32,
     "results": 34,
@@ -1167,7 +1167,7 @@
     "name": "Instagram post: Now more than ever, it’s...",
     "spend": 48.65,
     "impressions": 2626,
-    "reach": null,
+    "reach": 1840,
     "clicks": 53,
     "link_clicks": 59,
     "results": 58,
@@ -1187,7 +1187,7 @@
     "name": "Instagram post: Your super is not automatically a...",
     "spend": 48.64,
     "impressions": 3536,
-    "reach": null,
+    "reach": 3008,
     "clicks": 86,
     "link_clicks": 87,
     "results": 96,
@@ -1207,7 +1207,7 @@
     "name": "Videos – 1 – Copy",
     "spend": 46.96,
     "impressions": 2806,
-    "reach": null,
+    "reach": 2331,
     "clicks": 17,
     "link_clicks": 12,
     "results": null,
@@ -1227,7 +1227,7 @@
     "name": "Videos – 4 – Copy",
     "spend": 43.4,
     "impressions": 543,
-    "reach": null,
+    "reach": 344,
     "clicks": 9,
     "link_clicks": 7,
     "results": null,
@@ -1247,7 +1247,7 @@
     "name": "Videos – 5 – Copy",
     "spend": 42.96,
     "impressions": 2199,
-    "reach": null,
+    "reach": 1901,
     "clicks": 14,
     "link_clicks": 12,
     "results": null,
@@ -1267,7 +1267,7 @@
     "name": "Videos – 3 – Copy",
     "spend": 23.87,
     "impressions": 487,
-    "reach": null,
+    "reach": 307,
     "clicks": 9,
     "link_clicks": 6,
     "results": null,
@@ -1287,7 +1287,7 @@
     "name": "Instagram post: According to Roy Morgan's 'Single...",
     "spend": 20.88,
     "impressions": 911,
-    "reach": null,
+    "reach": 769,
     "clicks": 24,
     "link_clicks": 26,
     "results": 23,
@@ -1307,7 +1307,7 @@
     "name": "Instagram post: Financial wellbeing isn't...",
     "spend": 20.86,
     "impressions": 1826,
-    "reach": null,
+    "reach": 1442,
     "clicks": 28,
     "link_clicks": 29,
     "results": 29,
@@ -1317,7 +1317,7 @@
     "adset_id": "120248810769600005",
     "adset_name": "Instagram post: Financial wellbeing isn't...",
     "ctr": 0.0153,
-    "cpc": 0.74,
+    "cpc": 0.75,
     "cpm": 11.42,
     "result_type": "Instagram profile visits",
     "cost_per_result": 0.72
@@ -1327,7 +1327,7 @@
     "name": "Instagram post: Is there a price on loyalty? 💸...",
     "spend": 20.84,
     "impressions": 1432,
-    "reach": null,
+    "reach": 1240,
     "clicks": 24,
     "link_clicks": 23,
     "results": 24,
@@ -1347,7 +1347,7 @@
     "name": "Image - 2 – Copy",
     "spend": 17.75,
     "impressions": 1724,
-    "reach": null,
+    "reach": 1316,
     "clicks": 8,
     "link_clicks": 4,
     "results": null,
@@ -1367,7 +1367,7 @@
     "name": "Instagram post: Still getting your head around...",
     "spend": 0.0,
     "impressions": 0,
-    "reach": null,
+    "reach": 0,
     "clicks": 0,
     "link_clicks": null,
     "results": null,
@@ -1784,11 +1784,20 @@
     {
      "week": "2026-11-02",
      "id": "120251011082670005",
-     "spend": 108.97,
-     "impressions": 9710,
+     "spend": 108.99,
+     "impressions": 9712,
      "clicks": 205,
      "link_clicks": 143,
      "results": 205
+    },
+    {
+     "week": "2026-11-09",
+     "id": "120251011082670005",
+     "spend": 105.18,
+     "impressions": 10242,
+     "clicks": 200,
+     "link_clicks": 151,
+     "results": 187
     }
    ],
    "adsets": [
@@ -2218,11 +2227,20 @@
     {
      "week": "2026-11-02",
      "id": "120251011082680005",
-     "spend": 108.97,
-     "impressions": 9710,
+     "spend": 108.99,
+     "impressions": 9712,
      "clicks": 205,
      "link_clicks": 143,
      "results": 205
+    },
+    {
+     "week": "2026-11-09",
+     "id": "120251011082680005",
+     "spend": 105.18,
+     "impressions": 10242,
+     "clicks": 200,
+     "link_clicks": 151,
+     "results": 187
     }
    ]
   }
@@ -2484,6 +2502,12 @@
    {
     "week": "2026-11-09",
     "signups": 0,
+    "started": 1,
+    "completed": 1
+   },
+   {
+    "week": "2026-11-16",
+    "signups": 0,
     "started": 0,
     "completed": 0
    }
@@ -2493,10 +2517,20 @@
     "flow_id": "UFPGam",
     "flow": "Welcomer Series",
     "status": "live",
-    "recipients": 137,
-    "open_rate": 0.5368,
-    "click_rate": 0.0515,
+    "recipients": 139,
+    "open_rate": 0.5435,
+    "click_rate": 0.0507,
     "conversions": 3,
+    "unsubscribes": 0
+   },
+   {
+    "flow_id": "WpX98y",
+    "flow": "RMYS - Welcome message",
+    "status": "live",
+    "recipients": 8,
+    "open_rate": 0.625,
+    "click_rate": 0.125,
+    "conversions": 0,
     "unsubscribes": 0
    },
    {
@@ -2518,16 +2552,6 @@
     "click_rate": 0.5,
     "conversions": 0,
     "unsubscribes": 0
-   },
-   {
-    "flow_id": "WpX98y",
-    "flow": "RMYS - Welcome message",
-    "status": "live",
-    "recipients": 8,
-    "open_rate": 0.625,
-    "click_rate": 0.125,
-    "conversions": 0,
-    "unsubscribes": 0
    }
   ],
   "forms": [
@@ -2535,9 +2559,9 @@
     "form_id": "TDhqfB",
     "form": "Email Full Page",
     "status": "live",
-    "viewers": 1156,
-    "submits": 59,
-    "submit_rate": 0.03968
+    "viewers": 1191,
+    "submits": 60,
+    "submit_rate": 0.03859
    },
    {
     "form_id": "Tk8ETn",
@@ -2548,22 +2572,6 @@
     "submit_rate": 0.10324
    },
    {
-    "form_id": "U2JC9C",
-    "form": "U2JC9C (archived form)",
-    "status": "archived",
-    "viewers": 26,
-    "submits": 13,
-    "submit_rate": 0.30233
-   },
-   {
-    "form_id": "UBWcJp",
-    "form": "T | Event Subscribers -",
-    "status": "live",
-    "viewers": 77,
-    "submits": 1,
-    "submit_rate": 0.01266
-   },
-   {
     "form_id": "XsZpjf",
     "form": "T | Financial Health Check Start",
     "status": "live",
@@ -2572,15 +2580,41 @@
     "submit_rate": 0.09375
    },
    {
+    "form_id": "UBWcJp",
+    "form": "T | Event Subscribers - ",
+    "status": "live",
+    "viewers": 77,
+    "submits": 1,
+    "submit_rate": 0.01266
+   },
+   {
     "form_id": "Xzb9Lg",
     "form": "T | General Subscriber Pop Up",
     "status": "draft",
     "viewers": 44,
     "submits": 1,
     "submit_rate": 0.02174
+   },
+   {
+    "form_id": "U2JC9C",
+    "form": "U2JC9C (archived form)",
+    "status": "archived",
+    "viewers": 26,
+    "submits": 13,
+    "submit_rate": 0.30233
    }
   ],
   "campaigns": [
+   {
+    "campaign_id": "01M73S13HHBMM6SJFRZAFYSX7S",
+    "campaign": "November 2026 | Monthly Newsletter (clone)",
+    "sent": "2026-11-11 12:15",
+    "recipients": 40,
+    "open_rate": 0.23684,
+    "click_rate": 0.02632,
+    "conversions": 1,
+    "unsubscribes": 1
+   },
    {
     "campaign_id": "01M4EQSMDA76C85YYKVQAVZGEK",
     "campaign": "09102026 | General Announcement",
@@ -2594,190 +2628,16 @@
   ],
   "forms_weekly": [
    {
-    "week": "2026-08-03",
-    "form_id": "TDhqfB",
-    "viewers": 41,
-    "submits": 2
-   },
-   {
-    "week": "2026-08-10",
-    "form_id": "TDhqfB",
-    "viewers": 53,
-    "submits": 1
-   },
-   {
-    "week": "2026-08-17",
-    "form_id": "TDhqfB",
-    "viewers": 19,
-    "submits": 0
-   },
-   {
-    "week": "2026-08-24",
-    "form_id": "TDhqfB",
-    "viewers": 115,
-    "submits": 3
-   },
-   {
-    "week": "2026-08-31",
-    "form_id": "TDhqfB",
-    "viewers": 57,
-    "submits": 0
-   },
-   {
-    "week": "2026-09-07",
-    "form_id": "TDhqfB",
-    "viewers": 58,
-    "submits": 1
-   },
-   {
-    "week": "2026-09-14",
-    "form_id": "TDhqfB",
-    "viewers": 218,
-    "submits": 44
-   },
-   {
-    "week": "2026-09-21",
-    "form_id": "TDhqfB",
-    "viewers": 113,
-    "submits": 0
-   },
-   {
-    "week": "2026-09-28",
-    "form_id": "TDhqfB",
-    "viewers": 147,
-    "submits": 3
-   },
-   {
-    "week": "2026-10-05",
-    "form_id": "TDhqfB",
-    "viewers": 117,
-    "submits": 2
-   },
-   {
-    "week": "2026-10-12",
-    "form_id": "TDhqfB",
-    "viewers": 145,
-    "submits": 3
-   },
-   {
-    "week": "2026-10-19",
-    "form_id": "TDhqfB",
-    "viewers": 118,
-    "submits": 0
-   },
-   {
-    "week": "2026-10-26",
-    "form_id": "TDhqfB",
-    "viewers": 46,
-    "submits": 0
-   },
-   {
-    "week": "2026-11-02",
-    "form_id": "TDhqfB",
-    "viewers": 43,
-    "submits": 0
-   },
-   {
-    "week": "2026-11-09",
-    "form_id": "TDhqfB",
+    "week": "2026-02-23",
+    "form_id": "UBWcJp",
     "viewers": 1,
     "submits": 0
    },
    {
-    "week": "2026-07-27",
-    "form_id": "Tk8ETn",
-    "viewers": 42,
-    "submits": 9
-   },
-   {
-    "week": "2026-08-03",
-    "form_id": "Tk8ETn",
-    "viewers": 39,
-    "submits": 1
-   },
-   {
-    "week": "2026-08-10",
-    "form_id": "Tk8ETn",
-    "viewers": 6,
+    "week": "2026-03-02",
+    "form_id": "UBWcJp",
+    "viewers": 7,
     "submits": 0
-   },
-   {
-    "week": "2026-08-17",
-    "form_id": "Tk8ETn",
-    "viewers": 1,
-    "submits": 0
-   },
-   {
-    "week": "2026-08-24",
-    "form_id": "Tk8ETn",
-    "viewers": 8,
-    "submits": 6
-   },
-   {
-    "week": "2026-08-31",
-    "form_id": "Tk8ETn",
-    "viewers": 3,
-    "submits": 0
-   },
-   {
-    "week": "2026-09-07",
-    "form_id": "Tk8ETn",
-    "viewers": 3,
-    "submits": 2
-   },
-   {
-    "week": "2026-09-14",
-    "form_id": "Tk8ETn",
-    "viewers": 8,
-    "submits": 6
-   },
-   {
-    "week": "2026-09-21",
-    "form_id": "Tk8ETn",
-    "viewers": 11,
-    "submits": 3
-   },
-   {
-    "week": "2026-09-28",
-    "form_id": "Tk8ETn",
-    "viewers": 13,
-    "submits": 7
-   },
-   {
-    "week": "2026-10-05",
-    "form_id": "Tk8ETn",
-    "viewers": 4,
-    "submits": 1
-   },
-   {
-    "week": "2026-10-12",
-    "form_id": "Tk8ETn",
-    "viewers": 1,
-    "submits": 0
-   },
-   {
-    "week": "2026-10-19",
-    "form_id": "Tk8ETn",
-    "viewers": 5,
-    "submits": 0
-   },
-   {
-    "week": "2026-09-14",
-    "form_id": "U2JC9C",
-    "viewers": 12,
-    "submits": 3
-   },
-   {
-    "week": "2026-09-28",
-    "form_id": "U2JC9C",
-    "viewers": 13,
-    "submits": 8
-   },
-   {
-    "week": "2026-10-05",
-    "form_id": "U2JC9C",
-    "viewers": 1,
-    "submits": 2
    },
    {
     "week": "2026-03-02",
@@ -2786,16 +2646,46 @@
     "submits": 7
    },
    {
+    "week": "2026-03-02",
+    "form_id": "Xzb9Lg",
+    "viewers": 6,
+    "submits": 0
+   },
+   {
     "week": "2026-03-09",
     "form_id": "XsZpjf",
     "viewers": 6,
     "submits": 1
    },
    {
+    "week": "2026-03-09",
+    "form_id": "Xzb9Lg",
+    "viewers": 5,
+    "submits": 0
+   },
+   {
+    "week": "2026-03-16",
+    "form_id": "UBWcJp",
+    "viewers": 5,
+    "submits": 0
+   },
+   {
     "week": "2026-03-16",
     "form_id": "XsZpjf",
     "viewers": 40,
     "submits": 1
+   },
+   {
+    "week": "2026-03-16",
+    "form_id": "Xzb9Lg",
+    "viewers": 28,
+    "submits": 0
+   },
+   {
+    "week": "2026-03-23",
+    "form_id": "UBWcJp",
+    "viewers": 11,
+    "submits": 0
    },
    {
     "week": "2026-03-23",
@@ -2810,9 +2700,27 @@
     "submits": 0
    },
    {
+    "week": "2026-04-06",
+    "form_id": "UBWcJp",
+    "viewers": 1,
+    "submits": 0
+   },
+   {
+    "week": "2026-04-13",
+    "form_id": "UBWcJp",
+    "viewers": 5,
+    "submits": 0
+   },
+   {
     "week": "2026-04-13",
     "form_id": "XsZpjf",
     "viewers": 3,
+    "submits": 0
+   },
+   {
+    "week": "2026-04-27",
+    "form_id": "UBWcJp",
+    "viewers": 1,
     "submits": 0
    },
    {
@@ -2882,79 +2790,253 @@
     "submits": 0
    },
    {
-    "week": "2026-02-23",
-    "form_id": "UBWcJp",
-    "viewers": 1,
-    "submits": 0
-   },
-   {
-    "week": "2026-03-02",
-    "form_id": "UBWcJp",
-    "viewers": 7,
-    "submits": 0
-   },
-   {
-    "week": "2026-03-16",
-    "form_id": "UBWcJp",
-    "viewers": 5,
-    "submits": 0
-   },
-   {
-    "week": "2026-03-23",
-    "form_id": "UBWcJp",
-    "viewers": 11,
-    "submits": 0
-   },
-   {
-    "week": "2026-04-06",
-    "form_id": "UBWcJp",
-    "viewers": 1,
-    "submits": 0
-   },
-   {
-    "week": "2026-04-13",
-    "form_id": "UBWcJp",
-    "viewers": 5,
-    "submits": 0
-   },
-   {
-    "week": "2026-04-27",
-    "form_id": "UBWcJp",
-    "viewers": 1,
-    "submits": 0
-   },
-   {
     "week": "2026-07-20",
     "form_id": "UBWcJp",
     "viewers": 1,
     "submits": 0
    },
    {
-    "week": "2026-03-02",
-    "form_id": "Xzb9Lg",
+    "week": "2026-07-27",
+    "form_id": "Tk8ETn",
+    "viewers": 42,
+    "submits": 9
+   },
+   {
+    "week": "2026-08-03",
+    "form_id": "TDhqfB",
+    "viewers": 41,
+    "submits": 2
+   },
+   {
+    "week": "2026-08-03",
+    "form_id": "Tk8ETn",
+    "viewers": 39,
+    "submits": 1
+   },
+   {
+    "week": "2026-08-10",
+    "form_id": "TDhqfB",
+    "viewers": 53,
+    "submits": 1
+   },
+   {
+    "week": "2026-08-10",
+    "form_id": "Tk8ETn",
     "viewers": 6,
     "submits": 0
    },
    {
-    "week": "2026-03-09",
-    "form_id": "Xzb9Lg",
+    "week": "2026-08-17",
+    "form_id": "TDhqfB",
+    "viewers": 19,
+    "submits": 0
+   },
+   {
+    "week": "2026-08-17",
+    "form_id": "Tk8ETn",
+    "viewers": 1,
+    "submits": 0
+   },
+   {
+    "week": "2026-08-24",
+    "form_id": "TDhqfB",
+    "viewers": 115,
+    "submits": 3
+   },
+   {
+    "week": "2026-08-24",
+    "form_id": "Tk8ETn",
+    "viewers": 8,
+    "submits": 6
+   },
+   {
+    "week": "2026-08-31",
+    "form_id": "TDhqfB",
+    "viewers": 57,
+    "submits": 0
+   },
+   {
+    "week": "2026-08-31",
+    "form_id": "Tk8ETn",
+    "viewers": 3,
+    "submits": 0
+   },
+   {
+    "week": "2026-09-07",
+    "form_id": "TDhqfB",
+    "viewers": 58,
+    "submits": 1
+   },
+   {
+    "week": "2026-09-07",
+    "form_id": "Tk8ETn",
+    "viewers": 3,
+    "submits": 2
+   },
+   {
+    "week": "2026-09-14",
+    "form_id": "TDhqfB",
+    "viewers": 218,
+    "submits": 44
+   },
+   {
+    "week": "2026-09-14",
+    "form_id": "Tk8ETn",
+    "viewers": 8,
+    "submits": 6
+   },
+   {
+    "week": "2026-09-14",
+    "form_id": "U2JC9C",
+    "viewers": 12,
+    "submits": 3
+   },
+   {
+    "week": "2026-09-21",
+    "form_id": "TDhqfB",
+    "viewers": 113,
+    "submits": 0
+   },
+   {
+    "week": "2026-09-21",
+    "form_id": "Tk8ETn",
+    "viewers": 11,
+    "submits": 3
+   },
+   {
+    "week": "2026-09-28",
+    "form_id": "TDhqfB",
+    "viewers": 147,
+    "submits": 3
+   },
+   {
+    "week": "2026-09-28",
+    "form_id": "Tk8ETn",
+    "viewers": 13,
+    "submits": 7
+   },
+   {
+    "week": "2026-09-28",
+    "form_id": "U2JC9C",
+    "viewers": 13,
+    "submits": 8
+   },
+   {
+    "week": "2026-10-05",
+    "form_id": "TDhqfB",
+    "viewers": 117,
+    "submits": 2
+   },
+   {
+    "week": "2026-10-05",
+    "form_id": "Tk8ETn",
+    "viewers": 4,
+    "submits": 1
+   },
+   {
+    "week": "2026-10-05",
+    "form_id": "U2JC9C",
+    "viewers": 1,
+    "submits": 2
+   },
+   {
+    "week": "2026-10-12",
+    "form_id": "TDhqfB",
+    "viewers": 145,
+    "submits": 3
+   },
+   {
+    "week": "2026-10-12",
+    "form_id": "Tk8ETn",
+    "viewers": 1,
+    "submits": 0
+   },
+   {
+    "week": "2026-10-19",
+    "form_id": "TDhqfB",
+    "viewers": 118,
+    "submits": 0
+   },
+   {
+    "week": "2026-10-19",
+    "form_id": "Tk8ETn",
     "viewers": 5,
     "submits": 0
    },
    {
-    "week": "2026-03-16",
-    "form_id": "Xzb9Lg",
-    "viewers": 28,
+    "week": "2026-10-26",
+    "form_id": "TDhqfB",
+    "viewers": 46,
     "submits": 0
+   },
+   {
+    "week": "2026-11-02",
+    "form_id": "TDhqfB",
+    "viewers": 43,
+    "submits": 0
+   },
+   {
+    "week": "2026-11-09",
+    "form_id": "TDhqfB",
+    "viewers": 42,
+    "submits": 1
    }
   ],
   "flows_weekly": [
+   {
+    "week": "2026-05-25",
+    "flow_id": "Ugqx6u",
+    "received": 1,
+    "opened": 1,
+    "clicked": 1,
+    "conversions": 0
+   },
+   {
+    "week": "2026-06-01",
+    "flow_id": "Ugqx6u",
+    "received": 1,
+    "opened": 1,
+    "clicked": 1,
+    "conversions": 0
+   },
+   {
+    "week": "2026-06-01",
+    "flow_id": "Vrjaa6",
+    "received": 2,
+    "opened": 2,
+    "clicked": 1,
+    "conversions": 0
+   },
+   {
+    "week": "2026-07-27",
+    "flow_id": "WpX98y",
+    "received": 4,
+    "opened": 3,
+    "clicked": 0,
+    "conversions": 0
+   },
+   {
+    "week": "2026-08-03",
+    "flow_id": "WpX98y",
+    "received": 1,
+    "opened": 1,
+    "clicked": 0,
+    "conversions": 0
+   },
    {
     "week": "2026-08-24",
     "flow_id": "UFPGam",
     "received": 1,
     "opened": 1,
     "clicked": 0,
+    "conversions": 0
+   },
+   {
+    "week": "2026-08-24",
+    "flow_id": "WpX98y",
+    "received": 3,
+    "opened": 1,
+    "clicked": 1,
     "conversions": 0
    },
    {
@@ -3030,51 +3112,11 @@
     "conversions": 0
    },
    {
-    "week": "2026-05-25",
-    "flow_id": "Ugqx6u",
-    "received": 1,
-    "opened": 1,
-    "clicked": 1,
-    "conversions": 0
-   },
-   {
-    "week": "2026-06-01",
-    "flow_id": "Ugqx6u",
-    "received": 1,
-    "opened": 1,
-    "clicked": 1,
-    "conversions": 0
-   },
-   {
-    "week": "2026-06-01",
-    "flow_id": "Vrjaa6",
-    "received": 2,
-    "opened": 2,
-    "clicked": 1,
-    "conversions": 0
-   },
-   {
-    "week": "2026-07-27",
-    "flow_id": "WpX98y",
-    "received": 4,
-    "opened": 3,
-    "clicked": 0,
-    "conversions": 0
-   },
-   {
-    "week": "2026-08-03",
-    "flow_id": "WpX98y",
+    "week": "2026-11-09",
+    "flow_id": "UFPGam",
     "received": 1,
     "opened": 1,
     "clicked": 0,
-    "conversions": 0
-   },
-   {
-    "week": "2026-08-24",
-    "flow_id": "WpX98y",
-    "received": 3,
-    "opened": 1,
-    "clicked": 1,
     "conversions": 0
    }
   ]
