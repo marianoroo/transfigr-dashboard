@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-15T22:05:41Z",
- "as_of": "2026-11-16",
+ "generated_at": "2026-11-29T22:04:48Z",
+ "as_of": "2026-11-30",
  "sources": {
   "meta": "Meta Ads API via Claude connector, ad account 4085972288327697 (lifetime rows + weekly campaign/ad set rows)",
   "linkedin": "LinkedIn Campaign Manager, account 559843556 (lifetime), read in Chrome",
@@ -2507,6 +2507,18 @@
    },
    {
     "week": "2026-11-16",
+    "signups": 3,
+    "started": 3,
+    "completed": 1
+   },
+   {
+    "week": "2026-11-23",
+    "signups": 2,
+    "started": 3,
+    "completed": 1
+   },
+   {
+    "week": "2026-11-30",
     "signups": 0,
     "started": 0,
     "completed": 0
@@ -2517,9 +2529,9 @@
     "flow_id": "UFPGam",
     "flow": "Welcomer Series",
     "status": "live",
-    "recipients": 139,
-    "open_rate": 0.5435,
-    "click_rate": 0.0507,
+    "recipients": 153,
+    "open_rate": 0.5197,
+    "click_rate": 0.0461,
     "conversions": 3,
     "unsubscribes": 0
    },
@@ -2559,17 +2571,17 @@
     "form_id": "TDhqfB",
     "form": "Email Full Page",
     "status": "live",
-    "viewers": 1191,
-    "submits": 60,
-    "submit_rate": 0.03859
+    "viewers": 1253,
+    "submits": 61,
+    "submit_rate": 0.03448
    },
    {
     "form_id": "Tk8ETn",
     "form": "Subscribe form",
     "status": "live",
-    "viewers": 105,
+    "viewers": 106,
     "submits": 35,
-    "submit_rate": 0.10324
+    "submit_rate": 0.10294
    },
    {
     "form_id": "XsZpjf",
@@ -2610,7 +2622,7 @@
     "campaign": "November 2026 | Monthly Newsletter (clone)",
     "sent": "2026-11-11 12:15",
     "recipients": 40,
-    "open_rate": 0.23684,
+    "open_rate": 0.31579,
     "click_rate": 0.02632,
     "conversions": 1,
     "unsubscribes": 1
@@ -2980,6 +2992,24 @@
     "form_id": "TDhqfB",
     "viewers": 42,
     "submits": 1
+   },
+   {
+    "week": "2026-11-16",
+    "form_id": "TDhqfB",
+    "viewers": 40,
+    "submits": 1
+   },
+   {
+    "week": "2026-11-23",
+    "form_id": "TDhqfB",
+    "viewers": 51,
+    "submits": 0
+   },
+   {
+    "week": "2026-11-23",
+    "form_id": "Tk8ETn",
+    "viewers": 1,
+    "submits": 0
    }
   ],
   "flows_weekly": [
@@ -3116,6 +3146,22 @@
     "flow_id": "UFPGam",
     "received": 1,
     "opened": 1,
+    "clicked": 0,
+    "conversions": 0
+   },
+   {
+    "week": "2026-11-16",
+    "flow_id": "UFPGam",
+    "received": 3,
+    "opened": 1,
+    "clicked": 0,
+    "conversions": 0
+   },
+   {
+    "week": "2026-11-23",
+    "flow_id": "UFPGam",
+    "received": 2,
+    "opened": 2,
     "clicked": 0,
     "conversions": 0
    }
