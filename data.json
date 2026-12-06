@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T22:04:48Z",
- "as_of": "2026-11-30",
+ "generated_at": "2026-12-06T22:04:27Z",
+ "as_of": "2026-12-07",
  "sources": {
   "meta": "Meta Ads API via Claude connector, ad account 4085972288327697 (lifetime rows + weekly campaign/ad set rows)",
   "linkedin": "LinkedIn Campaign Manager, account 559843556 (lifetime), read in Chrome",
@@ -2519,6 +2519,12 @@
    },
    {
     "week": "2026-11-30",
+    "signups": 3,
+    "started": 1,
+    "completed": 1
+   },
+   {
+    "week": "2026-12-07",
     "signups": 0,
     "started": 0,
     "completed": 0
@@ -2529,9 +2535,9 @@
     "flow_id": "UFPGam",
     "flow": "Welcomer Series",
     "status": "live",
-    "recipients": 153,
-    "open_rate": 0.5197,
-    "click_rate": 0.0461,
+    "recipients": 160,
+    "open_rate": 0.5031,
+    "click_rate": 0.044,
     "conversions": 3,
     "unsubscribes": 0
    },
@@ -2571,9 +2577,9 @@
     "form_id": "TDhqfB",
     "form": "Email Full Page",
     "status": "live",
-    "viewers": 1253,
-    "submits": 61,
-    "submit_rate": 0.03448
+    "viewers": 1334,
+    "submits": 62,
+    "submit_rate": 0.03282
    },
    {
     "form_id": "Tk8ETn",
@@ -2617,6 +2623,16 @@
    }
   ],
   "campaigns": [
+   {
+    "campaign_id": "01M82QVH0MJNTVD6FD03CC0W15",
+    "campaign": "December 2026 | Monthly Newsletter",
+    "sent": "2026-11-30 12:15",
+    "recipients": 43,
+    "open_rate": 0.46512,
+    "click_rate": 0,
+    "conversions": 0,
+    "unsubscribes": 0
+   },
    {
     "campaign_id": "01M73S13HHBMM6SJFRZAFYSX7S",
     "campaign": "November 2026 | Monthly Newsletter (clone)",
@@ -3010,6 +3026,12 @@
     "form_id": "Tk8ETn",
     "viewers": 1,
     "submits": 0
+   },
+   {
+    "week": "2026-11-30",
+    "form_id": "TDhqfB",
+    "viewers": 94,
+    "submits": 1
    }
   ],
   "flows_weekly": [
@@ -3162,6 +3184,14 @@
     "flow_id": "UFPGam",
     "received": 2,
     "opened": 2,
+    "clicked": 0,
+    "conversions": 0
+   },
+   {
+    "week": "2026-11-30",
+    "flow_id": "UFPGam",
+    "received": 3,
+    "opened": 1,
     "clicked": 0,
     "conversions": 0
    }
