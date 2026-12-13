@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T22:04:27Z",
- "as_of": "2026-12-07",
+ "generated_at": "2026-12-13T22:04:33Z",
+ "as_of": "2026-12-14",
  "sources": {
   "meta": "Meta Ads API via Claude connector, ad account 4085972288327697 (lifetime rows + weekly campaign/ad set rows)",
   "linkedin": "LinkedIn Campaign Manager, account 559843556 (lifetime), read in Chrome",
@@ -2525,6 +2525,12 @@
    },
    {
     "week": "2026-12-07",
+    "signups": 2,
+    "started": 1,
+    "completed": 1
+   },
+   {
+    "week": "2026-12-14",
     "signups": 0,
     "started": 0,
     "completed": 0
@@ -2535,8 +2541,8 @@
     "flow_id": "UFPGam",
     "flow": "Welcomer Series",
     "status": "live",
-    "recipients": 160,
-    "open_rate": 0.5031,
+    "recipients": 161,
+    "open_rate": 0.522,
     "click_rate": 0.044,
     "conversions": 3,
     "unsubscribes": 0
@@ -2577,17 +2583,17 @@
     "form_id": "TDhqfB",
     "form": "Email Full Page",
     "status": "live",
-    "viewers": 1334,
+    "viewers": 1354,
     "submits": 62,
-    "submit_rate": 0.03282
+    "submit_rate": 0.03171
    },
    {
     "form_id": "Tk8ETn",
     "form": "Subscribe form",
     "status": "live",
-    "viewers": 106,
+    "viewers": 107,
     "submits": 35,
-    "submit_rate": 0.10294
+    "submit_rate": 0.10264
    },
    {
     "form_id": "XsZpjf",
@@ -2638,7 +2644,7 @@
     "campaign": "November 2026 | Monthly Newsletter (clone)",
     "sent": "2026-11-11 12:15",
     "recipients": 40,
-    "open_rate": 0.31579,
+    "open_rate": 0.34211,
     "click_rate": 0.02632,
     "conversions": 1,
     "unsubscribes": 1
@@ -2663,15 +2669,15 @@
    },
    {
     "week": "2026-03-02",
-    "form_id": "UBWcJp",
-    "viewers": 7,
-    "submits": 0
-   },
-   {
-    "week": "2026-03-02",
     "form_id": "XsZpjf",
     "viewers": 15,
     "submits": 7
+   },
+   {
+    "week": "2026-03-02",
+    "form_id": "UBWcJp",
+    "viewers": 7,
+    "submits": 0
    },
    {
     "week": "2026-03-02",
@@ -2688,12 +2694,6 @@
    {
     "week": "2026-03-09",
     "form_id": "Xzb9Lg",
-    "viewers": 5,
-    "submits": 0
-   },
-   {
-    "week": "2026-03-16",
-    "form_id": "UBWcJp",
     "viewers": 5,
     "submits": 0
    },
@@ -2705,20 +2705,26 @@
    },
    {
     "week": "2026-03-16",
+    "form_id": "UBWcJp",
+    "viewers": 5,
+    "submits": 0
+   },
+   {
+    "week": "2026-03-16",
     "form_id": "Xzb9Lg",
     "viewers": 28,
     "submits": 0
    },
    {
     "week": "2026-03-23",
-    "form_id": "UBWcJp",
-    "viewers": 11,
+    "form_id": "XsZpjf",
+    "viewers": 5,
     "submits": 0
    },
    {
     "week": "2026-03-23",
-    "form_id": "XsZpjf",
-    "viewers": 5,
+    "form_id": "UBWcJp",
+    "viewers": 11,
     "submits": 0
    },
    {
@@ -2735,26 +2741,26 @@
    },
    {
     "week": "2026-04-13",
-    "form_id": "UBWcJp",
-    "viewers": 5,
-    "submits": 0
-   },
-   {
-    "week": "2026-04-13",
     "form_id": "XsZpjf",
     "viewers": 3,
     "submits": 0
    },
    {
-    "week": "2026-04-27",
+    "week": "2026-04-13",
     "form_id": "UBWcJp",
-    "viewers": 1,
+    "viewers": 5,
     "submits": 0
    },
    {
     "week": "2026-04-27",
     "form_id": "XsZpjf",
     "viewers": 7,
+    "submits": 0
+   },
+   {
+    "week": "2026-04-27",
+    "form_id": "UBWcJp",
+    "viewers": 1,
     "submits": 0
    },
    {
@@ -3032,6 +3038,24 @@
     "form_id": "TDhqfB",
     "viewers": 94,
     "submits": 1
+   },
+   {
+    "week": "2026-12-07",
+    "form_id": "TDhqfB",
+    "viewers": 34,
+    "submits": 0
+   },
+   {
+    "week": "2026-12-07",
+    "form_id": "Tk8ETn",
+    "viewers": 1,
+    "submits": 0
+   },
+   {
+    "week": "2026-12-14",
+    "form_id": "TDhqfB",
+    "viewers": 2,
+    "submits": 0
    }
   ],
   "flows_weekly": [
@@ -3077,18 +3101,18 @@
    },
    {
     "week": "2026-08-24",
-    "flow_id": "UFPGam",
-    "received": 1,
-    "opened": 1,
-    "clicked": 0,
-    "conversions": 0
-   },
-   {
-    "week": "2026-08-24",
     "flow_id": "WpX98y",
     "received": 3,
     "opened": 1,
     "clicked": 1,
+    "conversions": 0
+   },
+   {
+    "week": "2026-08-24",
+    "flow_id": "UFPGam",
+    "received": 1,
+    "opened": 1,
+    "clicked": 0,
     "conversions": 0
    },
    {
@@ -3192,6 +3216,14 @@
     "flow_id": "UFPGam",
     "received": 3,
     "opened": 1,
+    "clicked": 0,
+    "conversions": 0
+   },
+   {
+    "week": "2026-12-07",
+    "flow_id": "UFPGam",
+    "received": 0,
+    "opened": 2,
     "clicked": 0,
     "conversions": 0
    }
